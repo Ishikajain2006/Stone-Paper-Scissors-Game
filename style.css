@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    display:flex ;
+    justify-content:center ;
+    background-color: #081b31;
+    color: whitesmoke;
+    height:80px ;
+    line-height : 5rem ;  /*text ko beech me le aaya*/
+}
+#choices{
+    display:flex ;
+    justify-content: space-evenly;
+}
+.choice{
+    margin-top: 3rem;
+    height:250px ;
+    width:250px ;
+    border-radius: 50%;
+    overflow: hidden ;
+}
+.choice img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* Fills the circle without distortion */
+}
+.choice:hover{
+    /* opacity:0.5 ; */
+    border:2px solid black ;
+    /* cursor: pointer; */
+}
+#score-board{
+    display:flex ;
+    justify-content: space-evenly;
+    
+}
+div{
+    margin-top: 3rem;
+    font-size: 30px;
+    font-style:bold;
+}
+#user-score , #comp-score{
+   font-size: 80px;
+}
+#msg-container{
+    margin-top: 3rem ;
+}
+#msg{
+    display:flex ;
+    background-color: #081b31;
+    color: whitesmoke;
+    height: 80px ;
+    width:400px ;
+    border-radius: 40px;
+    font-size: 40px ;
+    line-height: 1rem ;
+    justify-content:center ;
+    align-items: center;
+    margin: 0 auto; /*center the element horizontaly */
+}
+/* #msg:hover{
+    border:20px solid burlywood ;
+} */
+
